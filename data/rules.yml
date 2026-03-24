@@ -1,0 +1,21 @@
+rules:
+- rule: Ativar formulário de câmbio
+  steps:
+  - intent: pergunta_cambio
+  - action: cambio_form
+  - active_loop: cambio_form
+
+- rule: Executar conversão ao finalizar o formulário
+  condition:
+  - active_loop: cambio_form
+  steps:
+  - action: cambio_form
+  - active_loop: null
+  - slot_was_set:
+    - requested_slot: null
+  - action: action_converter_moedas
+
+- rule: Responder saudação
+  steps:
+  - intent: saudacao
+  - action: utter_saudacao

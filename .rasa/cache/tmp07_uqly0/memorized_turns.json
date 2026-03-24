@@ -1,0 +1,19 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJxVjkEKwzAMBL+iB5jSXv2VEIybiCCwpWAruRj/vSoOgdx2h2XYqXUHbS94hrgoCXtoIwSOGT1cJVFVZNvWJFptlAXXGFasSiweps/rPTsYVAptmG94xiRlNAd/ZJqjoqGGrKSEJpwewqfpUpiK2F6ohx3LdrDGsMT8Jel9/gFcuEfw": "action_converter_moedas",
+    "eJzNj0EKwzAMBL+iB5jSXv2VEIzriCCwpWAruZj8vWoTCrn12Jt2WAbt0HcHfam4hZiUhD304wgcC3o4Q6amyNZtWbRZqQhOMUzYlFg8DI/bfXRwUKk0Y/nCLWapR3LwRqZZGxrqyEpKaMLhIryaToWpiO0L9bBgnVfWGFIsT5L9txFJeMOqWMPH3v53zvgCzmqSUA==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbU4MS0zMT4pv6S2NhYAlbUd3w==": "utter_soubot",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbU4MS0zMT4pv6SWgEmlJSWpRfHF+aUgtfgNigUAGSg50A==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+2NhYAPkUcrw==": "utter_saudacao",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+WgDGlJSWpRfFw1XjMiQUAL4M4FQ==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbW4IDUlMyWxtjYWAFsRHRE=": "utter_despedida",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbW4IDUlMyWxloA5pSUlqUXxCOX4TIoFANnTOTs=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhILUovTSvJDE+OTE3KTO/tjYWABMBH54=": "utter_pergunta_moeda",
+    "eJyNjEEKgDAMBL/SB/iCfkUkxBokYNOSpl5K/25B8aq3HZidufXJtax0AgbjJN61e4BgJO8eOLgYyXBrIR0Oy0DzLpPuVQwhYFw59Y9aNSOF9xQTbfgjulwGxEB9": "action_listen",
+    "eJyljk0KAyEMha/iAYbSbr2KiKQzaQloMmicjXj3yvSPdtNFd3nw5XvPtT6ZtmbcAsxKwta0+xEYElrzCJGKIg+2FsyDIR5RrVkxXysrhBnSmaT/sFVVzOH1lAQX+Fv6PbFE0TKg3R4WLEos1rjT4ejfZaOJlHCA7gP0k3nuIL5IThA2iJJ79zfov3KW": "utter_pergunta_valor",
+    "eJy1j0sKAjEMhq/SAwyi216llBJnogTaZGjT2ZS5u8XxgW5ExF1++P5HXFsH0+aMS4BRSdiath2BIaE1NxGpKHJna8HcGeIu1ZoZ87myQhghHUnWD2lVFXN4mJLgBD+Hvk8sUbR06JoeJixKLNa4w27vn2W9iZSwg+4F9IO57yA+SU4QFoiSv3xt8/xvjL8AwICnvw==": "action_listen",
+    "eJzFkN0KgzAMRl8lD1DGdttXESmZZiNgE2mjN+K7r+h+2ECG7GJ3/eDky0mraXYw9YnGgI2xiodpfQTBSB7uoeNsJIUdMqXCsJRoHnpK10EMQ4PxzDp/aRvMKIXnUFRq8efST8XcqeUCLe2hpWws6qE6HY71a1nZxMZUwOoNrB08PFgumiKGETtNO09bZ/4ls+dLHCyVa3KwKbZQ20L1DZk9240=": "action_converter_moedas",
+    "eJzFkN0KwjAMRl8lD1BEb/sqY5S6RQmsyWiz3Yy9u7XzBwWRMdC7fnDy5TTVNBuY+oij842SsIVpeTj2AS3cQkdJkTM7JIyZIc5RLfQYzwOrd40PR5L5S9ugitE9hoJg6zeXviumTjRlqLS7FpMSi4XqsNvXz2V5EylhBqsXsDZw9yA+SQzejb6TuPJry8y/ZNacxECpXJKBj2KF2ijUCI8Yr4cqJuk3avUFwKETiw==": "action_listen"
+  }
+}

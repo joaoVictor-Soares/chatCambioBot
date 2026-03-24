@@ -1,0 +1,62 @@
+version: "3.1"
+
+intents:
+  - saudacao
+  - despedida
+  - pergunta_cambio
+  - informa_valor
+  - desafia_bot
+
+entities:
+  - moeda_origem
+  - moeda_destino
+  - valor
+
+forms:
+  cambio_form:
+    required_slots:
+      - moeda_destino
+      - valor
+
+slots:
+  moeda_origem:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: moeda_origem
+  moeda_destino:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: moeda_destino
+  valor:
+    type: float
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: valor
+
+responses:
+  utter_saudacao:
+    - text: "Olá! Eu posso converter moedas para você. Qual conversão deseja fazer?"
+
+  utter_despedida:
+    - text: "Até logo! Se precisar de mais cotações, é só chamar."
+
+  utter_pergunta_moeda:
+    - text: "Certo! Para qual moeda você deseja converter (ex: Dólar, Euro, Peso)?"
+
+  utter_pergunta_valor:
+    - text: "Qual o valor que você deseja converter?"
+
+  utter_soubot:
+    - text: "Sou um assistente virtual especializado em conversão de moedas em tempo real."
+
+actions:
+  - action_converter_moedas
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

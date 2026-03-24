@@ -1,0 +1,8 @@
+stories:
+- story: fluxo de câmbio completo
+  steps:
+  - intent: pergunta_cambio
+  - action: cambio_form
+  - active_loop: cambio_form
+  - active_loop: null
+  - action: action_converter_moedas

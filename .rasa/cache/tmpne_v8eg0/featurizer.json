@@ -1,0 +1,59 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "back": 0,
+        "desafia_bot": 1,
+        "despedida": 2,
+        "informa_valor": 3,
+        "nlu_fallback": 4,
+        "out_of_scope": 5,
+        "pergunta_cambio": 6,
+        "restart": 7,
+        "saudacao": 8,
+        "session_start": 9
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "action_converter_moedas": 13,
+        "utter_despedida": 14,
+        "utter_pergunta_moeda": 15,
+        "utter_pergunta_valor": 16,
+        "utter_saudacao": 17,
+        "utter_soubot": 18,
+        "cambio_form": 19
+      },
+      "entities": {
+        "moeda_destino": 0,
+        "moeda_origem": 1,
+        "valor": 2
+      },
+      "slots": {
+        "moeda_origem_0": 0,
+        "moeda_destino_0": 1,
+        "valor_0": 2,
+        "valor_1": 3
+      },
+      "active_loop": {
+        "cambio_form": 0
+      }
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

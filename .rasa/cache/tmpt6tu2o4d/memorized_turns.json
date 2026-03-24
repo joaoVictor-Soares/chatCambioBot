@@ -1,0 +1,13 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+2NhYAPkUcrw==": "utter_saudacao",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhOLE0JTE5Mb+WgDGlJSWpRfFw1XjMiQUAL4M4FQ==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhILUovTSvJDE+OTE3KTO/tjYWABMBH54=": "utter_pergunta_moeda",
+    "eJyNjEEKgDAMBL/SB/iCfkUkxBokYNOSpl5K/25B8aq3HZidufXJtax0AgbjJN61e4BgJO8eOLgYyXBrIR0Oy0DzLpPuVQwhYFw59Y9aNSOF9xQTbfgjulwGxEB9": "action_listen",
+    "eJyljk0KAyEMha/iAYbSbr2KiKQzaQloMmicjXj3yvSPdtNFd3nw5XvPtT6ZtmbcAsxKwta0+xEYElrzCJGKIg+2FsyDIR5RrVkxXysrhBnSmaT/sFVVzOH1lAQX+Fv6PbFE0TKg3R4WLEos1rjT4ejfZaOJlHCA7gP0k3nuIL5IThA2iJJ79zfov3KW": "utter_pergunta_valor",
+    "eJy1j0sKAjEMhq/SAwyi216llBJnogTaZGjT2ZS5u8XxgW5ExF1++P5HXFsH0+aMS4BRSdiath2BIaE1NxGpKHJna8HcGeIu1ZoZ87myQhghHUnWD2lVFXN4mJLgBD+Hvk8sUbR06JoeJixKLNa4w27vn2W9iZSwg+4F9IO57yA+SU4QFoiSv3xt8/xvjL8AwICnvw==": "action_listen",
+    "eJzFkEsKwzAMRK/iA4TSbn2VEIyaqEFgS8GWszG5e03SDy2UUrLoTgNPMyO1ZWlMmSLODnolYWvKNjiGgNbchKekyJXNCWNliKtUayaMY2YF10M4kyxf3LIqRvdYCoID7DZ9r5i8aKrQ6u4GTEos1rSnw7F7htUkUsIKti9g15h7D+KLxABuBi/xx9O2nX+V2f2SNeVzencF61TWoQ==": "action_converter_moedas",
+    "eJzFkN0KwjAMRl+lDzBEb/sqo5S4RQmsyUiz3Yy9u3XzB70RGeJdAyff+Zp6mis39YpjhMZI2LtpfUSGhN7dho6yIRd2yKiFIS6jedejngc2iA2kI8n8IW0wQ42PpSTYwubQ94q5E8sFWtJji9mIxbv6sNuHp6yYyAgLWL+AoXL3HsQn0QRxhE70y6+tO/8qs/kki2WjvREeUa9XWbT5Bz3CBaBYCbM=": "action_listen"
+  }
+}

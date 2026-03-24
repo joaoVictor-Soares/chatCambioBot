@@ -1,0 +1,58 @@
+version: "3.1"
+
+nlu:
+- intent: saudacao
+  examples: |
+    - oi
+    - olá
+    - ei
+    - e aí?
+    - tudo bem?
+    - com vai?
+    - bom dia
+    - boa tarde
+    - boa noite
+    - blz!
+
+- intent: despedida
+  examples: |
+    - valeu
+    - até mais
+    - inté
+    - inté+
+    - tchau
+    - adeus
+    - te vejo por ai
+
+- intent: pergunta_cambio
+  examples: |
+    - Quanto dá [100](valor) [reais](moeda_origem) em [dólar](moeda_destino)?
+    - Converta [cinquenta](valor) [euros](moeda_origem) para [reais](moeda_destino)
+    - [10](valor) [dólares](moeda_origem) em [pesos](moeda_destino)
+    - Qual a cotação do [dólar](moeda_destino) hoje?
+    - Quanto vale [1](valor) [libra](moeda_origem) em [reais](moeda_destino)?
+    - [200](valor) [USD](moeda_origem) para [BRL](moeda_destino)
+    - Converta [quinhentos](valor) [ienes](moeda_origem)
+    - Quanto está o [euro](moeda_destino)?
+    - Transformar [reais](moeda_origem) em [dólares](moeda_destino)
+
+- intent: informa_valor
+  examples: |
+    - [reais](moeda_origem)
+    - [dólar](moeda_destino)
+    - [BRL](moeda_origem)
+    - [USD](moeda_destino)
+    - [EUR](moeda_destino)
+    - [150](valor)
+    - [mil](valor)
+    - [pesos argentinos](moeda_destino)
+    - [libra esterlina](moeda_origem)
+    - [bitcoins](moeda_destino)
+    - [CAD](moeda_origem)
+
+- intent: desafia_bot
+  examples: |
+    - O que é voce
+    - Quem você pensa que é
+    - Você parece doido
+    - Você parece estranho
